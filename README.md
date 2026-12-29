@@ -31,6 +31,11 @@ We didn't just display the comet — we **measured it**: 1.154°/day, within ~1.
 
 🌐 **[Live demo](https://sanaasif1217.github.io/cipher-x-crew/)** · Python · FastAPI · Astropy · React · TypeScript
 
+### 🩺 RecallRx
+A RAG-based revision app for house officers that answers from their own books and marks confidence with a **Danger Zone** for answers that feel sure but are wrong. I led the **Frontend / UI-UX**. Submitted to the HEC Pak Angels GenAI cohort on 20 December 2026.
+
+🎥 **[Demo video](https://youtu.be/ZPPNDtCK0_c)** · Python · Streamlit · RAG
+
 ### 🎬 Syntax & Stories
 My educational channel teaching Computer Science, programming and AI in Urdu-English.
 📸 **[@syntaxandstories_](https://instagram.com/syntaxandstories_)**
